@@ -9,7 +9,7 @@ characters — a Yelp-style review of living with its owner, from the dog's
 point of view. The rating, the complaint, the thing it keeps coming back
 for: one exact household detail turned into a joke.
 
-Bounty: https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde
+Bounty: [Your Dog's One-Line Yelp Review of Living With You](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
 
 ## Run
 
